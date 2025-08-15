@@ -1,0 +1,10 @@
+---
+- name: Create a folder on Ubuntu
+  hosts: all
+  become: yes  # Run with sudo
+  tasks:
+    - name: Create directory /opt/myfolder
+      file:
+        path: /opt/myfolder
+        state: directory
+        mode: '0755'
